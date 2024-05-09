@@ -1,12 +1,12 @@
 # Team. Leaning Mate
 
-# 1. 팀원
+## 1. 팀원
 
 |[<img src="https://github.com/wjdwnsdnjs13.png" width="150px" height="200px" />](https://github.com/wjdwnsdnjs13)|[<img src="https://github.com/RTUnu12.png" width="150px" height="200px" />](https://github.com/RTUnu12) |[<img src="https://github.com/Sonwon112.png" width="150px" height="200px" />](https://github.com/Sonwon112)|
 |:---:|:---:|:---:|
 | 준원 | 태웅 | 원일 |
 
-# 2. 목표
+## 2. 목표
 
 * 제 1 목표는 **취업**이다.
 
