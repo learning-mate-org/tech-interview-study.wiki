@@ -2,7 +2,7 @@
 
 ## 1. 팀원
 
-|[<img src="https://github.com/wjdwnsdnjs13.png" width="150px" height="200px" />](https://github.com/wjdwnsdnjs13)|[<img src="https://github.com/RTUnu12.png" width="150px" height="200px" />](https://github.com/RTUnu12) |[<img src="https://github.com/Sonwon112.png" width="150px" height="200px" />](https://github.com/Sonwon112)|
+|[<img src="https://github.com/wjdwnsdnjs13.png" width="200px" height="250px" />](https://github.com/wjdwnsdnjs13)|[<img src="https://github.com/RTUnu12.png" width="200px" height="250px" />](https://github.com/RTUnu12) |[<img src="https://github.com/Sonwon112.png" width="200px" height="250px" />](https://github.com/Sonwon112)|
 |:---:|:---:|:---:|
 | 준원 | 태웅 | 원일 |
 
